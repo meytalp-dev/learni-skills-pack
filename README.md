@@ -1,12 +1,15 @@
-# Learni Skills Pack
+# Learni Skills Pack ✨
 
 חבילת סקילס מוכנה לשימוש עם Claude Code.
 מיועדת למורים, מנהלים ויזמים.
 
 ## התקנה
 
-1. העתיקו את תיקיית `.claude/skills/` לפרויקט שלכם
-2. פתחו את Claude Code ותתחילו לעבוד
+העתיקו והדביקו בטרמינל:
+
+```bash
+claude plugin marketplace add https://github.com/meytalp-dev/learni-skills-pack && claude plugin install learni-skills
+```
 
 ## סקילס בחבילה
 
