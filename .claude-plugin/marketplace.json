@@ -1,0 +1,21 @@
+{
+  "name": "learni-skills-pack",
+  "owner": {
+    "name": "Learni",
+    "email": "meytalp.dev@gmail.com"
+  },
+  "metadata": {
+    "description": "חבילת סקילס מוכנה לשימוש עם Claude Code — למורים, מנהלים ויזמים",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "learni-skills",
+      "source": "./plugins/learni-skills",
+      "description": "8 סקילס: Word, PowerPoint, Excel, PDF, עיצוב, SEO, אינפוגרפיקה וניתוח נתונים",
+      "version": "1.0.0",
+      "keywords": ["education", "hebrew", "office", "design"],
+      "category": "productivity"
+    }
+  ]
+}
